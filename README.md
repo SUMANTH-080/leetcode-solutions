@@ -16,6 +16,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1844-replace-all-digits-with-characters](https://github.com/SUMANTH-080/leetcode-solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2301-match-substring-after-replacement](https://github.com/SUMANTH-080/leetcode-solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3983-subsequence-after-one-replacement](https://github.com/SUMANTH-080/leetcode-solutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## String Matching

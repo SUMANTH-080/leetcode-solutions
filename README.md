@@ -8,6 +8,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/SUMANTH-080/leetcode-solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/SUMANTH-080/leetcode-solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/SUMANTH-080/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
+| [2104-sum-of-subarray-ranges](https://github.com/SUMANTH-080/leetcode-solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/SUMANTH-080/leetcode-solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/SUMANTH-080/leetcode-solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/SUMANTH-080/leetcode-solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
@@ -82,4 +83,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/SUMANTH-080/leetcode-solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/SUMANTH-080/leetcode-solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/SUMANTH-080/leetcode-solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 <!---LeetCode Topics End-->

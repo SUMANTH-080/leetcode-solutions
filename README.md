@@ -20,6 +20,7 @@
 | ------- | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/SUMANTH-080/leetcode-solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/SUMANTH-080/leetcode-solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SUMANTH-080/leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -27,6 +28,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/SUMANTH-080/leetcode-solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/SUMANTH-080/leetcode-solutions/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/SUMANTH-080/leetcode-solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SUMANTH-080/leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/SUMANTH-080/leetcode-solutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## String Matching
 | Problem Name | Difficulty |
@@ -48,10 +50,12 @@
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SUMANTH-080/leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SUMANTH-080/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SUMANTH-080/leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SUMANTH-080/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -93,4 +97,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/SUMANTH-080/leetcode-solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SUMANTH-080/leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 <!---LeetCode Topics End-->

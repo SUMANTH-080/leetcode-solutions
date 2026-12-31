@@ -135,6 +135,7 @@
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/SUMANTH-080/leetcode-solutions/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/SUMANTH-080/leetcode-solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Topological Sort
 | Problem Name | Difficulty |
